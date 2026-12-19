@@ -888,6 +888,12 @@ section { scroll-margin-top: 74px; }
   width: 100%;
 }
 
+
+..is-hidden {
+  display: none !important;
+}
+
+
 .skills .skill-overview {
   display: grid;
   align-content: center;
